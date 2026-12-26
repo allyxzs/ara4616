@@ -1,0 +1,33 @@
+{
+ "n": 4616,
+ "name": "Motors & Actuators Organizer",
+ "function": "motors & actuators organizer with cards, collections, records and shared responsibilities",
+ "palette": "#90e0a8",
+ "layout": "dial",
+ "port": 46160,
+ "defaults": [
+  22.0,
+  5.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  16.5,
+  1.83,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (motor tests)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"30\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"60\" r=\"9\" fill=\"#90e0a8\"/><path d=\"M60 30 V14 M60 90 v16 M30 60 H14 M90 60 h16 M39 39 L28 28 M81 81 l11 11\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
